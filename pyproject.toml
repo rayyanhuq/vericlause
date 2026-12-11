@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vericlause"
+version = "0.2.0"
+description = "VeriClause — ingestion, hybrid retrieval, evidence-verified QA and clause comparison"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.7",
+  "pydantic-settings>=2.3",
+  "pymupdf>=1.24.3",
+  "sqlalchemy[asyncio]>=2.0.30",
+  "asyncpg>=0.29",
+  "pgvector>=0.3.0",
+  "sentence-transformers>=3.0",
+  "transformers>=4.40",
+  "torch>=2.2",
+  "rank-bm25>=0.2.2",
+  "numpy>=1.26",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "python-multipart>=0.0.9",
+  "openai>=1.40",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[project.scripts]
+vericlause = "vericlause.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vericlause*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

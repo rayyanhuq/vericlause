@@ -1,0 +1,58 @@
+[
+  {
+    "query": "Can either party terminate for convenience and how much notice is required?",
+    "answerable": true
+  },
+  {
+    "query": "What interest is charged on late payments?",
+    "answerable": true
+  },
+  {
+    "query": "Which state's law governs the agreement?",
+    "answerable": true
+  },
+  {
+    "query": "What is the cap on liability?",
+    "answerable": true
+  },
+  {
+    "query": "clause 4.2 exclusions from confidential information",
+    "answerable": true
+  },
+  {
+    "query": "How long is the cure period after a material breach?",
+    "answerable": true
+  },
+  {
+    "query": "Is either party liable for lost profits or consequential damages?",
+    "answerable": true
+  },
+  {
+    "query": "How are disputes resolved, arbitration?",
+    "answerable": true
+  },
+  {
+    "query": "What is the warranty period for delivered hardware?",
+    "answerable": false
+  },
+  {
+    "query": "Who is the chief executive officer of Contoso?",
+    "answerable": false
+  },
+  {
+    "query": "What are the data residency requirements?",
+    "answerable": false
+  },
+  {
+    "query": "Is there a non-compete obligation after termination?",
+    "answerable": false
+  },
+  {
+    "query": "What is the force majeure notice period?",
+    "answerable": false
+  },
+  {
+    "query": "Which insurance coverage must the Supplier maintain?",
+    "answerable": false
+  }
+]
