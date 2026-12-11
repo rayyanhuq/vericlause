@@ -1,4 +1,6 @@
-# VeriClause — Evidence-First Contract Intelligence & Verification Platform
+﻿[![CI](https://github.com/rayyanhuq/vericlause/actions/workflows/ci.yml/badge.svg)](https://github.com/rayyanhuq/vericlause/actions/workflows/ci.yml)
+
+# VeriClause â€” Evidence-First Contract Intelligence & Verification Platform
 
 VeriClause is a contract analysis and clause comparison platform built around **verifiable citations and calibrated abstention**. Every claim is validated server-side with verbatim substring matching, numeric cross-checks, and bounding-box coordinates mapped onto the source PDF.
 
@@ -31,3 +33,7 @@ cp .env.example .env && docker compose up --build -d
 docker compose exec api python -m vericlause ingest samples/sample_msa.pdf --document-id doc_001
 ```
 Open `http://localhost:3000` for the web UI or `http://localhost:8000/docs` for OpenAPI docs.
+
+## Verification UI
+![Evidence Highlight](docs/evidence-highlight.png)
+![Calibrated Abstention](docs/calibrated-abstention.jpg)
