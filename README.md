@@ -36,4 +36,4 @@ Open `http://localhost:3000` for the web UI or `http://localhost:8000/docs` for 
 
 ## Verification UI
 ![Evidence Highlight](docs/evidence-highlight.png)
-![Calibrated Abstention](docs/calibrated-abstention.jpg)
+![Calibrated Abstention](docs/calibrated-abstention.png)
