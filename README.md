@@ -1,6 +1,6 @@
 ﻿[![CI](https://github.com/rayyanhuq/vericlause/actions/workflows/ci.yml/badge.svg)](https://github.com/rayyanhuq/vericlause/actions/workflows/ci.yml)
 
-# VeriClause â€” Evidence-First Contract Intelligence & Verification Platform
+# VeriClause - Evidence-First Contract Intelligence & Verification Platform
 
 VeriClause is a contract analysis and clause comparison platform built around **verifiable citations and calibrated abstention**. Every claim is validated server-side with verbatim substring matching, numeric cross-checks, and bounding-box coordinates mapped onto the source PDF.
 
